@@ -1,0 +1,15 @@
+Upstream and related open-source projects:
+
+- nfsu2-recompiled-r36s by Manuel Peña (manuelpllull):
+  https://github.com/manuelpllull/nfsu2-recompiled-r36s
+- nfsu2-recompiled by codepdbh:
+  https://github.com/codepdbh/nfsu2-recompiled
+- pcrecomp by sp00nznet:
+  https://github.com/sp00nznet/pcrecomp
+- MojoShader by Ryan C. Gordon (icculus):
+  https://github.com/icculus/mojoshader
+  https://icculus.org/mojoshader/
+- DXVK by Philip Rebohle (doitsujin) and contributors:
+  https://github.com/doitsujin/dxvk
+- MorphOS SDL2 by BeWorld:
+  https://github.com/MorphOS-Ports/SDL
